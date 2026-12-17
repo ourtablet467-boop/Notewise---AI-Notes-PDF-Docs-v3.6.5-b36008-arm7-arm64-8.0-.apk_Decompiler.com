@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:animateLayoutChanges="true">
+    <com.yygg.note.app.shared.ui.SegmentControlView
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/billing_period_toggle_container"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="10dp"/>
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/price_loading_progress_bar"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:indeterminate="true"/>
+    <TextView
+        android:textColor="?attr/colorError"
+        android:gravity="center"
+        android:id="@+id/failed_to_load_price_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/failed_to_fetch_price_message"
+        style="@style/TextAppearance.Material3.BodyMedium"/>
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/storage_plan_cards_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

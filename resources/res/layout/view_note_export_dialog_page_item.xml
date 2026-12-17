@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="center_horizontal"
+    android:layout_width="80dp"
+    android:layout_height="130dp"
+    android:layout_marginBottom="5dp"
+    android:layout_marginHorizontal="2dp">
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/note_export_dialog_page_item_container"
+        android:clickable="true"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="5dp"
+        android:foreground="?attr/selectableItemBackground"
+        app:cardCornerRadius="@dimen/thumbnail_corner_radius"
+        app:cardElevation="3dp"
+        app:layout_constraintBottom_toTopOf="@+id/note_export_dialog_page_item_page_number_text"
+        app:layout_constraintDimensionRatio="1:1.4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+        <ImageView
+            android:layout_gravity="center"
+            android:id="@+id/note_export_dialog_page_item_content"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:importantForAccessibility="no"/>
+        <com.yygg.note.app.shared.ui.SelectionIndicator
+            android:layout_gravity="bottom|center_horizontal"
+            android:id="@+id/note_export_dialog_page_item_selection_indicator"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginBottom="5dp"/>
+    </com.google.android.material.card.MaterialCardView>
+    <TextView
+        android:id="@+id/note_export_dialog_page_item_page_number_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

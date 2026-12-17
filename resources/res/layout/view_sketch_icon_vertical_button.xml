@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/sketch_icon_vertical_button"
+    android:background="@drawable/rounded_shape_for_button"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:foreground="?attr/selectableItemBackground"
+    android:backgroundTint="@color/transparent"
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="10dp">
+    <ImageView
+        android:id="@+id/sketch_icon_vertical_button_icon_view"
+        android:clickable="false"
+        android:layout_width="@dimen/sketch_icon_vertical_button_size"
+        android:layout_height="@dimen/sketch_icon_vertical_button_size"
+        android:src="@drawable/ic_fountain_pen"
+        android:scaleType="fitCenter"/>
+    <TextView
+        android:textSize="11sp"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:id="@+id/sketch_icon_vertical_button_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:width="75dp"
+        android:textAlignment="center"/>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:clickable="true"
+    android:layout_width="60dp"
+    android:layout_height="60dp"
+    app:cardCornerRadius="8dp"
+    style="@style/Widget.Material3.CardView.Outlined">
+    <ImageView
+        android:id="@+id/image_view_thumbnail"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"/>
+</com.google.android.material.card.MaterialCardView>

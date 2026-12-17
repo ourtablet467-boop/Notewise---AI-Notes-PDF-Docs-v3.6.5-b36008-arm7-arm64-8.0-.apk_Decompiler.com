@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="end"
+    android:orientation="vertical"
+    android:id="@+id/recycle_bin_info_container"
+    android:background="@drawable/slightly_rounded_shape"
+    android:paddingTop="15dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:backgroundTint="@color/systemGray6"
+    android:paddingHorizontal="10dp">
+    <TextView
+        android:gravity="start"
+        android:id="@+id/text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/recycle_bin_explanation_message"
+        android:paddingHorizontal="10dp"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/empty_bin_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/empty_recycle_bin"
+        style="?attr/materialTextButtonStyle"/>
+</LinearLayout>

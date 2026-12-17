@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@android:color/black"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/view_pager_full_screen"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <com.yygg.note.app.shared.ui.CloseButton
+        android:layout_gravity="end|top"
+        android:id="@+id/close_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:alpha="0.6"/>
+    <com.google.android.material.tabs.TabLayout
+        android:layout_gravity="bottom|center_horizontal"
+        android:id="@+id/item_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/transparent"
+        app:tabBackground="@drawable/ic_dot_indicator"
+        app:tabGravity="center"
+        app:tabIndicatorHeight="0dp"
+        app:tabPadding="0dp"/>
+</FrameLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph_purchase"
+    app:startDestination="@+id/purchaseUnlimitedFragment">
+    <fragment
+        android:name="com.yygg.note.app.purchase.unlimited.PurchaseUnlimitedFragment"
+        android:id="@+id/purchaseUnlimitedFragment">
+        <action
+            android:id="@+id/navigate_to_stripe_unlimited_activation_fragment"
+            app:destination="@+id/stripeUnlimitedActivationFragment"/>
+    </fragment>
+    <fragment
+        android:name="com.yygg.note.app.purchase.unlimited.StripeUnlimitedActivationFragment"
+        android:id="@+id/stripeUnlimitedActivationFragment"/>
+    <action
+        android:id="@+id/open_purchase_dialog"
+        app:destination="@+id/purchaseDialogFragment"/>
+    <dialog
+        android:name="com.yygg.note.app.purchase.purchasedialog.PurchaseDialogFragment"
+        android:id="@+id/purchaseDialogFragment">
+        <argument
+            android:name="data"
+            app:argType="string"/>
+    </dialog>
+</navigation>

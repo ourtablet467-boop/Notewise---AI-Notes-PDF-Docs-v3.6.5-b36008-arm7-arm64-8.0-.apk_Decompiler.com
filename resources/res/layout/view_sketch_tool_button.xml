@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@drawable/circle_shape"
+    android:focusable="false"
+    android:clickable="true"
+    android:layout_width="@dimen/note_floating_ui_button_size"
+    android:layout_height="@dimen/note_floating_ui_button_size"
+    android:foreground="?attr/selectableItemBackground"
+    android:backgroundTint="@color/transparent">
+    <View
+        android:id="@+id/circular_selection_background"
+        android:background="@drawable/circle_shape"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="1dp"
+        android:backgroundTint="?attr/colorSecondaryContainer"/>
+    <ImageView
+        android:id="@+id/sketch_tool_button_icon_view"
+        android:padding="5dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/ic_lasso"
+        android:scaleType="fitCenter"
+        app:tint="?attr/colorOnSecondaryContainer"/>
+    <ImageView
+        android:id="@+id/audio_recording_indicator"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/ic_stop"
+        android:importantForAccessibility="no"
+        app:tint="?attr/colorError"/>
+    <com.yygg.note.app.shared.ui.WaveformAnimationView
+        android:layout_gravity="center"
+        android:id="@+id/audio_playback_indicator"
+        android:visibility="gone"
+        android:layout_width="25dp"
+        android:layout_height="20dp"/>
+</FrameLayout>

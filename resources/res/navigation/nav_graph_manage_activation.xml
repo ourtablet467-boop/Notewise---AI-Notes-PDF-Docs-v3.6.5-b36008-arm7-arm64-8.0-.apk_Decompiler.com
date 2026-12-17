@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph_manage_activation"
+    app:startDestination="@+id/manageActivationFragment">
+    <fragment
+        android:label="@string/manage_activation"
+        android:name="com.yygg.note.app.purchase.unlimitedactivation.ManageActivationFragment"
+        android:id="@+id/manageActivationFragment"/>
+</navigation>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="@dimen/chatbot_message_spacing"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <TextView
+        android:textColor="@color/md_theme_onSurface"
+        android:id="@+id/chatbot_received_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/chatbot_message_spacing"
+        android:textIsSelectable="true"
+        style="@style/TextAppearance.Material3.BodyMedium"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/chatbot_podcast_container"
+        android:background="@drawable/rounded_shape"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <include
+            android:id="@+id/podcast_playback_layout"
+            layout="@layout/view_chatbot_podcast_playback"/>
+    </LinearLayout>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/chatbot_action_buttons_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/chatbot_message_spacing">
+        <include layout="@layout/view_chatbot_action_item"/>
+        <include layout="@layout/view_chatbot_action_item"/>
+        <include layout="@layout/view_chatbot_action_item"/>
+    </LinearLayout>
+</LinearLayout>

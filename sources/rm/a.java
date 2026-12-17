@@ -1,0 +1,26 @@
+package rm;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import kotlin.jvm.internal.Intrinsics;
+
+/* JADX INFO: compiled from: r8-map-id-a61a4a8e15b40302172935a5ec4e635089b40ab0861898f89738a00f70061d9f */
+/* JADX INFO: loaded from: classes4.dex */
+public final class a implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final Object createFromParcel(Parcel source) {
+        Intrinsics.checkNotNullParameter(source, "source");
+        b bVar = new b();
+        bVar.f38296b = source.readInt();
+        bVar.f38297c = source.readInt();
+        bVar.f38298d = source.readLong();
+        bVar.f38299e = source.readLong();
+        bVar.f38300f = source.readLong();
+        return bVar;
+    }
+
+    @Override // android.os.Parcelable.Creator
+    public final Object[] newArray(int i11) {
+        return new b[i11];
+    }
+}

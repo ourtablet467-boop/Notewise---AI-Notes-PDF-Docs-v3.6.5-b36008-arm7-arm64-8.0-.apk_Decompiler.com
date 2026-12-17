@@ -1,0 +1,36 @@
+package oa;
+
+import java.io.Serializable;
+
+/* JADX INFO: compiled from: r8-map-id-a61a4a8e15b40302172935a5ec4e635089b40ab0861898f89738a00f70061d9f */
+/* JADX INFO: loaded from: classes.dex */
+public final class f extends lg implements Serializable {
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final Object f31956c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final com.google.android.gms.internal.mlkit_vision_digital_ink.c3 f31957d;
+
+    public f(Object obj, com.google.android.gms.internal.mlkit_vision_digital_ink.c3 c3Var) {
+        super(0, false);
+        this.f31956c = obj;
+        this.f31957d = c3Var;
+    }
+
+    @Override // java.util.Map.Entry
+    public final Object getKey() {
+        return this.f31956c;
+    }
+
+    @Override // java.util.Map.Entry
+    public final Object getValue() {
+        return this.f31957d;
+    }
+
+    /* JADX WARN: Unreachable blocks removed: 1, instructions: 1 */
+    @Override // java.util.Map.Entry
+    public final Object setValue(Object obj) {
+        throw new UnsupportedOperationException();
+    }
+}

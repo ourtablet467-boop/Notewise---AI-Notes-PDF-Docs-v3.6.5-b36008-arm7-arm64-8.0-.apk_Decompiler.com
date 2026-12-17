@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yygg.note.app.shared.ui.AISingleSparkleAnimationView
+        android:layout_gravity="start"
+        android:id="@+id/ai_sparkle"
+        android:visibility="gone"
+        android:layout_width="36dp"
+        android:layout_height="36dp"/>
+</merge>

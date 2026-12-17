@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph_manage_cloud"
+    app:startDestination="@+id/manageCloudFragment">
+    <fragment
+        android:label="@string/manage_notewise_cloud"
+        android:name="com.yygg.note.app.purchase.managecloud.ManageCloudFragment"
+        android:id="@+id/manageCloudFragment"/>
+    <action
+        android:id="@+id/open_purchase_dialog"
+        app:destination="@+id/purchaseDialogFragment"/>
+    <dialog
+        android:label="PurchaseDialogFragment"
+        android:name="com.yygg.note.app.purchase.purchasedialog.PurchaseDialogFragment"
+        android:id="@+id/purchaseDialogFragment">
+        <argument
+            android:name="data"
+            app:argType="string"/>
+    </dialog>
+</navigation>

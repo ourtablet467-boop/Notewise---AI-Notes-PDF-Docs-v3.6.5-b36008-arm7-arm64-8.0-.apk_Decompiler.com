@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:animateLayoutChanges="true">
+    <androidx.fragment.app.FragmentContainerView
+        android:name="com.yygg.note.app.note.NotePageContainerFragment"
+        android:id="@+id/page_container_fragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <androidx.fragment.app.FragmentContainerView
+        android:name="com.yygg.note.app.note.NoteFloatingUIFragment"
+        android:id="@+id/floating_ui_fragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <androidx.fragment.app.FragmentContainerView
+        android:name="com.yygg.note.app.note.ai.magicselect.AIMagicSelectFragment"
+        android:id="@+id/ai_magic_select_fragment"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/quiz_container"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</FrameLayout>

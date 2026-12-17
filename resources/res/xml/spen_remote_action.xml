@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<remote-actions
+    enable_key="@462BDB05"
+    version="1.2">
+    <action
+        id="primary_action"
+        label="@string/primary_action"
+        priority="1"
+        repeatable="false"
+        trigger_key="CTRL_LEFT+SHIFT_LEFT+A">
+        <preference
+            name="gesture"
+            value="click"/>
+        <preference
+            name="button_only"
+            value="true"/>
+    </action>
+    <action
+        id="secondary_action"
+        label="@string/secondary_action"
+        priority="2"
+        repeatable="false"
+        trigger_key="CTRL_LEFT+SHIFT_LEFT+B">
+        <preference
+            name="gesture"
+            value="double_click"/>
+        <preference
+            name="button_only"
+            value="true"/>
+    </action>
+</remote-actions>

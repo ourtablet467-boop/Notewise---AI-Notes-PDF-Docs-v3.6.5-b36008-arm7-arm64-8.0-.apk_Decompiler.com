@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/popup_background"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/popup_margin"
+        android:minWidth="@dimen/popup_min_width"
+        android:elevation="@dimen/popup_elevation">
+        <ScrollView
+            android:layout_width="wrap_content"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:fadeScrollbars="false">
+            <LinearLayout
+                android:orientation="vertical"
+                android:id="@+id/zoom_level_list_container"
+                android:layout_width="@dimen/popup_min_width"
+                android:layout_height="wrap_content"/>
+        </ScrollView>
+        <View
+            android:background="?attr/colorOutlineVariant"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginBottom="5dp"
+            android:layout_marginHorizontal="12dp"/>
+        <com.yygg.note.app.shared.ui.RowButtonForMenu
+            android:id="@+id/zoom_to_fit_content_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:row_button_for_menu_icon="@drawable/ic_fit_to_content"
+            app:row_button_for_menu_text="@string/zoom_to_fit_content"/>
+        <com.yygg.note.app.shared.ui.RowButtonForMenu
+            android:id="@+id/lock_zoom_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:row_button_for_menu_icon="@drawable/ic_lock"
+            app:row_button_for_menu_text="@string/lock_zoom"/>
+    </LinearLayout>
+</LinearLayout>

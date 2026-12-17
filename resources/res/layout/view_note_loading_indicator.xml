@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:background="@drawable/capsule_shape"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:elevation="2dp"
+    android:backgroundTint="?attr/colorSurface"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginVertical="5dp"
+    android:paddingHorizontal="10dp">
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/circular_progress_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:layout_marginEnd="5dp"
+        android:layout_marginVertical="2dp"
+        app:indicatorSize="16dp"
+        app:trackThickness="2dp"/>
+    <TextView
+        android:textSize="11sp"
+        android:textColor="?attr/colorOnSurface"
+        android:gravity="center_vertical"
+        android:id="@+id/loading_indicator_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/general_loading_message"/>
+</LinearLayout>

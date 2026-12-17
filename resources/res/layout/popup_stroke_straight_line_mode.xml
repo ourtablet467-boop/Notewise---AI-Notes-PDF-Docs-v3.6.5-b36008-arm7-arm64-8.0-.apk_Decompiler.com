@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/popup_background"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/popup_margin"
+        android:minWidth="@dimen/popup_min_width"
+        android:elevation="@dimen/popup_elevation">
+        <com.yygg.note.app.shared.ui.RowButtonForMenu
+            android:id="@+id/hold_draw_draw_straight_line_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:row_button_for_menu_icon="@drawable/ic_hold_to_draw_straight_line"
+            app:row_button_for_menu_text="@string/hold_to_draw"/>
+        <com.yygg.note.app.shared.ui.RowButtonForMenu
+            android:id="@+id/always_draw_straight_line_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:row_button_for_menu_icon="@drawable/ic_draw_straight_line"
+            app:row_button_for_menu_text="@string/always"/>
+        <com.yygg.note.app.shared.ui.RowButtonForMenu
+            android:id="@+id/never_straight_line_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:row_button_for_menu_icon="@drawable/ic_draw_non_straight_line"
+            app:row_button_for_menu_text="@string/never"/>
+    </LinearLayout>
+</FrameLayout>

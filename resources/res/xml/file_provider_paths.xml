@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path
+        name="images"
+        path="images/"/>
+    <files-path
+        name="video"
+        path="video/"/>
+    <files-path
+        name="pdf"
+        path="pdf/"/>
+    <files-path
+        name="audioRecording"
+        path="audioRecording/"/>
+    <cache-path
+        name="temp-images"
+        path="images/"/>
+    <cache-path
+        name="temp-pdf"
+        path="pdf/"/>
+    <cache-path
+        name="temp-audioRecording"
+        path="audioRecording/"/>
+    <cache-path
+        name="temp-misc"
+        path="misc/"/>
+    <cache-path
+        name="cache-image"
+        path="cacheImage/"/>
+</paths>

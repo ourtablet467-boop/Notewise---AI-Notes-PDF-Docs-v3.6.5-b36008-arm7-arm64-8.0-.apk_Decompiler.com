@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/marketplace_copyright_popup_height">
+    <ScrollView
+        android:orientation="vertical"
+        android:background="@drawable/popup_background"
+        android:layout_width="250dp"
+        android:layout_height="match_parent"
+        android:layout_margin="@dimen/popup_margin"
+        android:elevation="@dimen/popup_elevation">
+        <TextView
+            android:textAppearance="@style/TextAppearance.Material3.BodyMedium"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="10dp"
+            android:text="@string/marketplace_item_copyright_explanation"/>
+    </ScrollView>
+</FrameLayout>

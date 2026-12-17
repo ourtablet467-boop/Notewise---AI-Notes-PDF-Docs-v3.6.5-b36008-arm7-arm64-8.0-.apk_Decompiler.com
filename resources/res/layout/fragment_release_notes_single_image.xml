@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/content_image_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/feature_highlights_message_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="@dimen/release_notes_feature_highlights_margin">
+        <TextView
+            android:textSize="@dimen/release_notes_feature_highlights_title_text_size"
+            android:textStyle="bold"
+            android:textColor="?attr/colorOnSecondary"
+            android:gravity="left"
+            android:id="@+id/title_text_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/feature_highlights"
+            android:layout_marginHorizontal="@dimen/release_notes_feature_highlights_margin"/>
+        <TextView
+            android:textSize="@dimen/release_notes_feature_highlights_title_text_size"
+            android:textStyle="bold"
+            android:textColor="?attr/colorOnSecondary"
+            android:gravity="left"
+            android:id="@+id/version_text_view"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/release_notes_feature_highlights_margin"/>
+    </LinearLayout>
+</FrameLayout>

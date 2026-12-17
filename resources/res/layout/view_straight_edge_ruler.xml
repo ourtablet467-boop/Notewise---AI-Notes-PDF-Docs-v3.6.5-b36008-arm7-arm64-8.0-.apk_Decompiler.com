@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/straight_edge_ruler_height">
+    <com.yygg.note.app.note.toolbox.ruler.StraightEdgeRulerBodyView
+        android:id="@+id/ruler_body_view"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <include
+        android:layout_gravity="center"
+        android:id="@+id/ruler_angle_indicator_view"
+        android:layout_width="@dimen/ruler_angle_text_width"
+        android:layout_height="@dimen/ruler_angle_text_height"
+        layout="@layout/view_ruler_angle_indicator"/>
+</FrameLayout>

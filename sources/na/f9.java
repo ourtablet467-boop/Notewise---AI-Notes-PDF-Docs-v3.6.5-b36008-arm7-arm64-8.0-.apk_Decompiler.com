@@ -1,0 +1,22 @@
+package na;
+
+/* JADX INFO: compiled from: r8-map-id-a61a4a8e15b40302172935a5ec4e635089b40ab0861898f89738a00f70061d9f */
+/* JADX INFO: loaded from: classes.dex */
+public final class f9 implements me.c {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final f9 f30151a = new f9();
+
+    static {
+        k2.a.g0(n2.q.o(j.class, new g(1)));
+    }
+
+    /* JADX WARN: Unreachable blocks removed: 2, instructions: 2 */
+    @Override // me.a
+    public final /* synthetic */ void a(Object obj, Object obj2) {
+        if (obj != null) {
+            throw new ClassCastException();
+        }
+        throw null;
+    }
+}

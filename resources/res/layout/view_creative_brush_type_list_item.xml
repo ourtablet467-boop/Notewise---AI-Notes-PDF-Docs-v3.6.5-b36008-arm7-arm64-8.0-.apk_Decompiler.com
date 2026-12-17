@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/popup_row_button_height"
+    android:foreground="?attr/selectableItemBackground"
+    android:paddingHorizontal="8dp">
+    <TextView
+        android:id="@+id/brush_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginHorizontal="16dp"
+        style="@style/TextAppearance.Material3.LabelMedium"/>
+    <ImageView
+        android:id="@+id/brush_preview"
+        android:layout_width="120dp"
+        android:layout_height="25dp"
+        android:scaleType="centerCrop"/>
+</LinearLayout>

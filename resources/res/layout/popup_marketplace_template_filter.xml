@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <androidx.core.widget.NestedScrollView
+        android:orientation="vertical"
+        android:background="@drawable/popup_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="@dimen/popup_margin"
+        android:elevation="@dimen/popup_elevation">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <com.yygg.note.app.shared.ui.RowButtonForMenu
+                android:id="@+id/clear_filter_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:row_button_for_menu_text="@string/clear_filter"
+                app:row_button_for_menu_tint="?attr/colorError"/>
+            <com.yygg.note.app.shared.ui.RowButtonForMenu
+                android:id="@+id/free_for_cloud_filter_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:row_button_for_menu_icon="@drawable/ic_cloud_checkmark"
+                app:row_button_for_menu_text="@string/free_for_notewise_cloud"/>
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/colors_recycler_view"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:nestedScrollingEnabled="false"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</FrameLayout>

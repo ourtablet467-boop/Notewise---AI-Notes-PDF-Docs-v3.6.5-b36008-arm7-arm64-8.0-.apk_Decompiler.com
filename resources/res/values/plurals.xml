@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="clear_current_pages_dialog_confirm">
+        <item quantity="one">Clear page</item>
+        <item quantity="other">Clear pages</item>
+    </plurals>
+    <plurals name="clear_current_pages_dialog_message">
+        <item quantity="one">This will erase everything on the current page. Do you wish to continue?</item>
+        <item quantity="other">This will erase everything on all the current pages. Do you wish to continue?</item>
+    </plurals>
+    <plurals name="clear_current_pages_dialog_title">
+        <item quantity="one">Clear current page?</item>
+        <item quantity="other">Clear current pages?</item>
+    </plurals>
+    <plurals name="connectivity_warning_days_remaining">
+        <item quantity="one">You have %d day remaining to connect to the internet.</item>
+        <item quantity="other">You have %d days remaining to connect to the internet.</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <plurals name="delete_dialog_title">
+        <item quantity="one">Delete %d item?</item>
+        <item quantity="other">Delete %d items?</item>
+    </plurals>
+    <plurals name="erase_clear_current_page">
+        <item quantity="one">Clear current page</item>
+        <item quantity="other">Clear current pages</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Fast forward %d second</item>
+        <item quantity="other">Fast forward %d seconds</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Rewind %d second</item>
+        <item quantity="other">Rewind %d seconds</item>
+    </plurals>
+    <plurals name="file_count">
+        <item quantity="one">%d file</item>
+        <item quantity="other">%d files</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="page_count">
+        <item quantity="one">%d page</item>
+        <item quantity="other">%d pages</item>
+    </plurals>
+    <plurals name="remaining_quota_text">
+        <item quantity="one">You can create %d more note</item>
+        <item quantity="other">You can create %d more notes</item>
+    </plurals>
+</resources>

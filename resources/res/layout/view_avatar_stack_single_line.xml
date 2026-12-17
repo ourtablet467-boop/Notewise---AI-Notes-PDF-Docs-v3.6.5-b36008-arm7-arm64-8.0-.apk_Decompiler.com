@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_width="250dp"
+    android:layout_height="@dimen/popup_row_button_height"
+    android:animateLayoutChanges="true"
+    android:paddingHorizontal="10dp">
+    <View
+        android:id="@+id/active_indicator"
+        android:background="@drawable/rounded_shape"
+        android:layout_width="6dp"
+        android:layout_height="6dp"
+        android:backgroundTint="@color/active_status_green"/>
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/user_profile_image_view"
+        android:padding="2dp"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_user_profile"
+        android:layout_marginHorizontal="10dp"
+        app:shapeAppearance="@style/ShapeableCircle"
+        app:strokeWidth="2dp"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/user_info_container"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1">
+        <TextView
+            android:ellipsize="end"
+            android:id="@+id/user_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lines="1"
+            style="@style/TextAppearance.Material3.LabelMedium"/>
+        <TextView
+            android:textSize="11sp"
+            android:ellipsize="end"
+            android:id="@+id/user_email"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lines="1"
+            style="@style/TextAppearance.Material3.BodySmall"/>
+    </LinearLayout>
+</LinearLayout>

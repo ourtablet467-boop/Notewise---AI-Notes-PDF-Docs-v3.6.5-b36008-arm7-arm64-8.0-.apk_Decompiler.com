@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/text_background_color_fragment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <com.yygg.note.app.note.toolbox.tooldetails.view.PropertySliderView
+        android:id="@+id/text_background_corner_radius_slider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/selection_control_slider_top_margin"
+        android:layout_marginHorizontal="10dp"
+        app:property_slider_view_max_value="100"
+        app:property_slider_view_min_value="0"
+        app:property_slider_view_show_add_minus_button="true"
+        app:property_slider_view_title="@string/corner_radius"/>
+    <com.yygg.note.app.note.toolbox.tooldetails.view.PropertySliderView
+        android:id="@+id/text_background_padding_slider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/selection_control_slider_top_margin"
+        android:layout_marginHorizontal="10dp"
+        app:property_slider_view_max_value="100"
+        app:property_slider_view_min_value="0"
+        app:property_slider_view_show_add_minus_button="true"
+        app:property_slider_view_title="@string/padding"/>
+</LinearLayout>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:id="@+id/icons_container"
+    android:background="@drawable/rounded_shape"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:alpha="0.8"
+    android:backgroundTint="?attr/colorSurfaceInverse"
+    android:paddingHorizontal="5dp"
+    android:paddingVertical="2dp">
+    <ImageView
+        android:id="@+id/tag_icon"
+        android:layout_width="14dp"
+        android:layout_height="14dp"
+        android:src="@drawable/ic_tag_filled"
+        app:tint="@color/folder_color_red"/>
+    <ImageView
+        android:id="@+id/star_icon"
+        android:layout_width="15dp"
+        android:layout_height="15dp"
+        android:src="@drawable/ic_star_filled"
+        app:tint="@color/note_starred_color"/>
+    <ImageView
+        android:id="@+id/collaborator_icon"
+        android:layout_width="15dp"
+        android:layout_height="15dp"
+        android:src="@drawable/ic_people_group"
+        android:layout_marginHorizontal="1dp"
+        app:tint="?attr/colorOnSurfaceInverse"/>
+    <ImageView
+        android:id="@+id/access_icon"
+        android:layout_width="15dp"
+        android:layout_height="15dp"
+        android:src="@drawable/ic_draw"
+        app:tint="?attr/colorOnSurfaceInverse"/>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ImageView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="center"
+    android:background="@drawable/circular_button_shape"
+    android:padding="5dp"
+    android:clickable="true"
+    android:layout_width="35dp"
+    android:layout_height="35dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:src="@drawable/ic_tag_outline"
+    android:importantForAccessibility="no"
+    android:backgroundTint="@color/transparent"
+    app:tint="@color/folder_color_red"/>

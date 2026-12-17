@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="10dp"
+    android:paddingVertical="6dp"
+    style="@style/RoundedContainerStyle">
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/ocr_excluded_from_search_message"
+        android:layout_weight="1"
+        android:layout_marginStart="5dp"
+        style="@style/TextAppearance.Material3.LabelMedium"/>
+    <com.google.android.material.button.MaterialButton
+        android:layout_gravity="center"
+        android:id="@+id/ai_upgrade_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="48dp"
+        android:text="@string/upgrade"
+        android:layout_marginStart="6dp"
+        style="@style/Widget.Material3.Button.TextButton"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/close_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:icon="@drawable/ic_close"
+        style="@style/Widget.App.Button.IconButton.MoreCompact"/>
+</LinearLayout>

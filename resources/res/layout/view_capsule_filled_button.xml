@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:background="@drawable/circular_button_shape"
+    android:focusable="true"
+    android:clickable="true"
+    android:layout_width="wrap_content"
+    android:layout_height="40dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:backgroundTint="?attr/colorSurfaceContainer">
+    <View
+        android:id="@+id/spacer"
+        android:layout_width="60dp"
+        android:layout_height="0dp"/>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/capsule_button_icon_view"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:scaleType="fitCenter"
+        android:layout_marginHorizontal="15dp"
+        app:tint="?attr/colorOnSurface"/>
+    <TextView
+        android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
+        android:textColor="?attr/colorOnSurface"
+        android:ellipsize="end"
+        android:layout_gravity="center"
+        android:id="@+id/capsule_button_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:scaleType="fitCenter"
+        android:maxWidth="100dp"
+        android:lines="1"
+        android:layout_marginHorizontal="15dp"/>
+</FrameLayout>

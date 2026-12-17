@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:layout_gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/parabola_shape_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:icon="@drawable/ic_shape_parabola"
+            style="?attr/materialIconButtonStyle"/>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/cubic_curve_shape_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:icon="@drawable/ic_shape_cubic_curve"
+            style="?attr/materialIconButtonStyle"/>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/bracket_shape_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:icon="@drawable/ic_shape"
+            style="?attr/materialIconButtonStyle"/>
+    </LinearLayout>
+</LinearLayout>

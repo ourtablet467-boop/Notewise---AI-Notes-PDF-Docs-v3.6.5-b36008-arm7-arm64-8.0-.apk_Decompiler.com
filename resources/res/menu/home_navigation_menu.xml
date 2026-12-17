@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:icon="@drawable/ic_home"
+        android:enabled="true"
+        android:id="@+id/home_tab_menu_item"
+        android:orderInCategory="0"
+        android:title="@string/root_folder_name"/>
+    <item
+        android:icon="@drawable/ic_people_group"
+        android:enabled="true"
+        android:id="@+id/shared_tab_menu_item"
+        android:orderInCategory="1"
+        android:title="@string/shared"/>
+    <item
+        android:icon="@drawable/ic_storefront"
+        android:enabled="true"
+        android:id="@+id/marketplace_tab_menu_item"
+        android:orderInCategory="2"
+        android:title="@string/marketplace"/>
+    <item
+        android:icon="@drawable/ic_auto_delete"
+        android:enabled="true"
+        android:id="@+id/recycle_bin_tab_menu_item"
+        android:orderInCategory="3"
+        android:title="@string/recycle_bin"/>
+</menu>

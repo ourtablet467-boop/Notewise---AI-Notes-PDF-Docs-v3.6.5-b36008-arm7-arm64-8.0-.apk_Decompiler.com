@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph_purchase"
+    app:startDestination="@+id/purchaseFragment">
+    <fragment
+        android:label="@string/upgrade"
+        android:name="com.yygg.note.app.purchase.PurchaseFragment"
+        android:id="@+id/purchaseFragment">
+        <action
+            android:id="@+id/navigate_to_purchase_unlimited_activity"
+            app:destination="@+id/purchaseUnlimitedActivity"/>
+        <action
+            android:id="@+id/navigate_to_purchase_cloud_activity"
+            app:destination="@+id/purchaseCloudActivity"/>
+        <action
+            android:id="@+id/open_business_sign_in_fragment"
+            app:destination="@+id/businessSignInFragment"/>
+    </fragment>
+    <activity
+        android:name="com.yygg.note.app.purchase.unlimited.PurchaseUnlimitedActivity"
+        android:id="@+id/purchaseUnlimitedActivity"/>
+    <activity
+        android:name="com.yygg.note.app.purchase.cloud.PurchaseCloudActivity"
+        android:id="@+id/purchaseCloudActivity"/>
+    <fragment
+        android:label="@string/upgrade"
+        android:name="com.yygg.note.app.purchase.business.BusinessSignInFragment"
+        android:id="@+id/businessSignInFragment">
+        <action
+            android:id="@+id/open_enter_otp_fragment"
+            app:destination="@+id/businessEnterOtpFragment"/>
+    </fragment>
+    <fragment
+        android:label="@string/upgrade"
+        android:name="com.yygg.note.app.purchase.business.BusinessEnterOtpFragment"
+        android:id="@+id/businessEnterOtpFragment">
+        <action
+            android:id="@+id/open_activate_unlimited_fragment"
+            app:destination="@+id/businessActivateUnlimitedFragment"
+            app:popUpTo="@+id/businessSignInFragment"/>
+    </fragment>
+    <fragment
+        android:label="@string/upgrade"
+        android:name="com.yygg.note.app.purchase.business.BusinessActivateUnlimitedFragment"
+        android:id="@+id/businessActivateUnlimitedFragment"/>
+</navigation>

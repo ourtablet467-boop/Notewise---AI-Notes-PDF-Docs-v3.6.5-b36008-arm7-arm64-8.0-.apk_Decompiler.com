@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yygg.note.app.shared.ui.CircularIconButton xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/icon"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="4dp"
+    app:circular_icon_button_icon="@drawable/ic_pen"
+    app:circular_icon_button_padding="6dp"
+    app:circular_icon_button_size="36dp"/>

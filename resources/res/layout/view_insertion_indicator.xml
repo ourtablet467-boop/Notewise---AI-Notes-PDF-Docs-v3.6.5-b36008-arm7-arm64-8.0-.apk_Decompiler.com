@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="5dp">
+    <ImageView
+        android:layout_gravity="center"
+        android:layout_width="3dp"
+        android:layout_height="110dp"
+        android:src="@drawable/dash_line_vertical"/>
+    <View
+        android:layout_gravity="center"
+        android:background="@drawable/circle_shape"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:backgroundTint="?attr/colorPrimary"/>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/insert_position_icon"
+        android:padding="5dp"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_margin="5dp"
+        android:src="@drawable/ic_add"
+        android:elevation="2dp"
+        app:tint="?attr/colorOnPrimary"/>
+    <TextView
+        android:textColor="?attr/colorOnPrimary"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:id="@+id/page_count_text"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_margin="5dp"
+        android:elevation="2dp"
+        style="@style/TextAppearance.Material3.LabelMedium"/>
+</FrameLayout>

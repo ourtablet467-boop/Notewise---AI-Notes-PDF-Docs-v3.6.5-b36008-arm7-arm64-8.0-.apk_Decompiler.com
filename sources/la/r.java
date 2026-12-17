@@ -1,0 +1,82 @@
+package la;
+
+import kotlin.jvm.internal.ClassBasedDeclarationContainer;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.jvm.internal.Reflection;
+
+/* JADX INFO: compiled from: r8-map-id-a61a4a8e15b40302172935a5ec4e635089b40ab0861898f89738a00f70061d9f */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class r {
+    public static final Class a(i50.c cVar) {
+        Intrinsics.checkNotNullParameter(cVar, "<this>");
+        Class<?> jClass = ((ClassBasedDeclarationContainer) cVar).getJClass();
+        Intrinsics.checkNotNull(jClass, "null cannot be cast to non-null type java.lang.Class<T of kotlin.jvm.JvmClassMappingKt.<get-java>>");
+        return jClass;
+    }
+
+    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
+    /* JADX WARN: Unreachable blocks removed: 1, instructions: 1 */
+    public static final Class b(i50.c cVar) {
+        Intrinsics.checkNotNullParameter(cVar, "<this>");
+        Class<?> jClass = ((ClassBasedDeclarationContainer) cVar).getJClass();
+        if (!jClass.isPrimitive()) {
+            Intrinsics.checkNotNull(jClass, "null cannot be cast to non-null type java.lang.Class<T of kotlin.jvm.JvmClassMappingKt.<get-javaObjectType>>");
+            return jClass;
+        }
+        String name = jClass.getName();
+        switch (name.hashCode()) {
+            case -1325958191:
+                if (name.equals("double")) {
+                    jClass = Double.class;
+                }
+                break;
+            case 104431:
+                if (name.equals("int")) {
+                    jClass = Integer.class;
+                }
+                break;
+            case 3039496:
+                if (name.equals("byte")) {
+                    jClass = Byte.class;
+                }
+                break;
+            case 3052374:
+                if (name.equals("char")) {
+                    jClass = Character.class;
+                }
+                break;
+            case 3327612:
+                if (name.equals("long")) {
+                    jClass = Long.class;
+                }
+                break;
+            case 3625364:
+                if (name.equals("void")) {
+                    jClass = Void.class;
+                }
+                break;
+            case 64711720:
+                if (name.equals("boolean")) {
+                    jClass = Boolean.class;
+                }
+                break;
+            case 97526364:
+                if (name.equals("float")) {
+                    jClass = Float.class;
+                }
+                break;
+            case 109413500:
+                if (name.equals("short")) {
+                    jClass = Short.class;
+                }
+                break;
+        }
+        Intrinsics.checkNotNull(jClass, "null cannot be cast to non-null type java.lang.Class<T of kotlin.jvm.JvmClassMappingKt.<get-javaObjectType>>");
+        return jClass;
+    }
+
+    public static final i50.c c(Class cls) {
+        Intrinsics.checkNotNullParameter(cls, "<this>");
+        return Reflection.getOrCreateKotlinClass(cls);
+    }
+}

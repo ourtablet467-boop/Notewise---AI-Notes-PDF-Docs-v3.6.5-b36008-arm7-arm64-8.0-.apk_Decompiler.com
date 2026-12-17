@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.yygg.note.app.note.toolbox.tooldetails.view.PropertySliderView
+        android:id="@+id/angle_control_slider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        app:property_slider_view_max_value="359"
+        app:property_slider_view_min_value="0"
+        app:property_slider_view_show_add_minus_button="true"
+        app:property_slider_view_title="@string/angle"/>
+</LinearLayout>

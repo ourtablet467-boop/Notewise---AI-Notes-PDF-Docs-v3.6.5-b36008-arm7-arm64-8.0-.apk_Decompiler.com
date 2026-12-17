@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@drawable/popup_background"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/popup_margin"
+        android:minWidth="@dimen/popup_min_width"
+        android:elevation="@dimen/popup_elevation">
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@+id/sort_order_section"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="5dp">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/sort_desc_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:icon="@drawable/ic_downward"
+                style="?attr/materialIconButtonStyle"/>
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/sort_asc_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:icon="@drawable/ic_upward"
+                style="?attr/materialIconButtonStyle"/>
+        </LinearLayout>
+        <com.yygg.note.app.shared.ui.RowButtonForMenu
+            android:id="@+id/sort_by_recommended_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:row_button_for_menu_text="@string/recommended_sort_option"/>
+        <com.yygg.note.app.shared.ui.RowButtonForMenu
+            android:id="@+id/sort_by_price_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:row_button_for_menu_text="@string/price"/>
+    </LinearLayout>
+</FrameLayout>

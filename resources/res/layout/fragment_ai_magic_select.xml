@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:animateLayoutChanges="true">
+    <com.yygg.note.app.note.ai.magicselect.AIMagicSelectView
+        android:id="@+id/ai_magic_select_view"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+    <LinearLayout
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/magic_select_detecting_container"
+        android:padding="20dp"
+        android:focusable="false"
+        android:visibility="gone"
+        android:clickable="false"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <com.yygg.note.app.shared.ui.AIDualSparkleAnimationView
+            android:id="@+id/magic_select_detecting_sparkle_view"
+            android:layout_width="100dp"
+            android:layout_height="100dp"/>
+        <com.google.android.material.textview.MaterialTextView
+            android:textAppearance="@style/TextAppearance.Material3.BodyLarge"
+            android:textColor="@color/white"
+            android:id="@+id/magic_select_detecting_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/general_wait_message"
+            android:alpha="0.9"/>
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton
+        android:layout_gravity="bottom|center_horizontal"
+        android:id="@+id/magic_select_close_button"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/page_margin_small"
+        android:text="@string/close"
+        app:icon="@drawable/ic_close"
+        style="@style/Widget.Material3.Button.TonalButton"/>
+</FrameLayout>

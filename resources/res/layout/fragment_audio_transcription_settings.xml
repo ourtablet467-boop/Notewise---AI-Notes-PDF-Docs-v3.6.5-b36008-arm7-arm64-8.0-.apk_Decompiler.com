@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:animateLayoutChanges="true"
+        android:layout_marginHorizontal="@dimen/block_container_margin">
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="@drawable/rounded_shape"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/md_theme_surfaceVariant"
+            android:paddingVertical="10dp">
+            <com.yygg.note.app.shared.ui.RowWithTrailingOptionsButton
+                android:id="@+id/language_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:row_with_trailing_options_button_option_button_icon_override="@drawable/ic_expand_up_down"
+                app:row_with_trailing_options_button_option_text="@string/set_up"
+                app:row_with_trailing_options_button_text="@string/language"/>
+            <com.yygg.note.app.shared.ui.CustomSwitchButton
+                android:id="@+id/auto_rename_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="@dimen/page_margin"
+                app:switch_subtitle="@string/auto_name_audio_subtitle"
+                app:switch_title="@string/auto_name_audio"/>
+        </LinearLayout>
+        <TextView
+            android:textColor="?attr/colorError"
+            android:id="@+id/audio_transcription_language_change_warning_text_view"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:layout_marginStart="@dimen/page_margin"
+            style="@style/TextAppearance.Material3.LabelSmall"/>
+    </LinearLayout>
+</ScrollView>

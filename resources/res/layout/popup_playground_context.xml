@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="horizontal"
+        android:background="@drawable/popup_background_horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/popup_row_button_height"
+        android:layout_margin="@dimen/popup_margin"
+        android:elevation="@dimen/popup_elevation">
+        <com.yygg.note.app.shared.ui.ButtonForHorizontalMenu
+            android:id="@+id/context_menu_paste_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:button_for_horizontal_menu_text="@string/paste"/>
+        <View
+            android:background="?attr/colorOutlineVariant"
+            android:layout_width="2dp"
+            android:layout_height="match_parent"
+            android:layout_marginVertical="10dp"/>
+        <com.yygg.note.app.shared.ui.ButtonForHorizontalMenu
+            android:id="@+id/context_menu_magic_select_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:button_for_horizontal_menu_icon="@drawable/ic_notewise_ai"
+            app:button_for_horizontal_menu_skip_icon_tint="true"
+            app:button_for_horizontal_menu_text="@string/ai_action_magic_select"/>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:animateLayoutChanges="true"
+        android:layout_marginHorizontal="@dimen/block_container_margin">
+        <LinearLayout
+            android:orientation="vertical"
+            android:background="@drawable/rounded_shape"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="@color/md_theme_surfaceVariant"
+            android:paddingVertical="10dp">
+            <com.yygg.note.app.shared.ui.RowWithTrailingOptionsButton
+                android:id="@+id/scrollbar_position_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/page_margin"
+                android:layout_marginEnd="10dp"
+                app:row_with_trailing_options_button_horizontal_padding="0dp"
+                app:row_with_trailing_options_button_text="@string/scrollbar_position"/>
+            <com.yygg.note.app.shared.ui.RowWithTrailingOptionsButton
+                android:id="@+id/page_scroll_direction_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/page_margin"
+                android:layout_marginEnd="10dp"
+                app:row_with_trailing_options_button_horizontal_padding="0dp"
+                app:row_with_trailing_options_button_text="@string/scroll_direction"/>
+            <com.yygg.note.app.shared.ui.RowWithTrailingOptionsButton
+                android:id="@+id/page_layout_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/page_margin"
+                android:layout_marginEnd="10dp"
+                app:row_with_trailing_options_button_horizontal_padding="0dp"
+                app:row_with_trailing_options_button_text="@string/page_layout_label"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

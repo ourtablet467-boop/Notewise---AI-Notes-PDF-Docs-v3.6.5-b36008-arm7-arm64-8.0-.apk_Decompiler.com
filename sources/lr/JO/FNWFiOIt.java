@@ -1,0 +1,51 @@
+package lr.JO;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class FNWFiOIt {
+    public static String ASmjpvBbbvJsNF;
+    public static String DNsH;
+    public static String DQXQSXPlqQzYWc;
+    public static String ETDLY;
+    public static String FAcnBIqBZZS;
+    public static String HHajrbv;
+    public static String IYQY;
+    public static String JPgwSfkkM;
+    public static String JrRtmJAziQBnPSE;
+    public static String MuTfum;
+    public static String NCgvbozeLQElre;
+    public static String OMAAdVAUwJuEOF;
+    public static String OdmsPjaWD;
+    public static String OwCPiJJ;
+    public static String PljMW;
+    public static String QcaOUHwEi;
+    public static String Rmdpy;
+    public static String SGdCplJfUz;
+    public static String TNAvEhtroA;
+    public static String TOPIdoRGgZPKWnN;
+    public static String UXwjyC;
+    public static String UlVbrf;
+    public static String XEWyVrndcb;
+    public static String cGxvevySqURhsCH;
+    public static String clgBa;
+    public static String eEOfgPn;
+    public static String eRe;
+    public static String evIEIIq;
+    public static String evLx;
+    public static String gLDRkyH;
+    public static String gUblSNTUM;
+    public static String gpKCpH;
+    public static String hrfrUHlyEDFOU;
+    public static String jXKWSlYYO;
+    public static String jgyhWOhcNNvm;
+    public static String kZrc;
+    public static String keFtwgn;
+    public static String ldwWll;
+    public static String qdw;
+    public static String sTzZ;
+    public static String wINmg;
+    public static String weojngBalFjmC;
+    public static String xCnckpgm;
+    public static String xZVtckjnBO;
+    public static String yVFNVBfrEujVWLe;
+    public static String zGZagFnTsXXgjf;
+}

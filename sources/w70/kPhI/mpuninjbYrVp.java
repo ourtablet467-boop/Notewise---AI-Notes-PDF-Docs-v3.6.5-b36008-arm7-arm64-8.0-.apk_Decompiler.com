@@ -1,0 +1,58 @@
+package w70.kPhI;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class mpuninjbYrVp {
+    public static String BbiPCGxUAdocZpQ;
+    public static String CcAnBngj;
+    public static String DCmeqttUA;
+    public static String DUrqUQhkqfZ;
+    public static String DoACIhyHi;
+    public static String HIfi;
+    public static String HxLI;
+    public static String Jcdbi;
+    public static String KsoiIuMVl;
+    public static String LuI;
+    public static String NiXgyIlXPZgU;
+    public static String OCCHVlW;
+    public static String ORKST;
+    public static String PYjXOsP;
+    public static String PxelmbmyC;
+    public static String QyRHNKpmIzv;
+    public static String RlTTU;
+    public static String Rvvb;
+    public static String TDapiLzUsJj;
+    public static String TQGbvBGnMeTZW;
+    public static String UJfgPRYPVAWOXnj;
+    public static String UNpQhUuQ;
+    public static String VSH;
+    public static String VnGSczSglEuoiRs;
+    public static String VoDJQXxrdDW;
+    public static String WtuvV;
+    public static String XeOzxKTSFACSp;
+    public static String YjF;
+    public static String ZLFpkJ;
+    public static String ZfQxBeiQRaWx;
+    public static String aDicQ;
+    public static String aRxXbnmwo;
+    public static String caIWfF;
+    public static String ckoZpTswK;
+    public static String dzRUKIadadxt;
+    public static String fKjO;
+    public static String gFPKSKB;
+    public static String gtdYhqyW;
+    public static String iiLh;
+    public static String ipZAMbpvi;
+    public static String jNrjecEX;
+    public static String jNvImAPMOVtG;
+    public static String kIvtjdeF;
+    public static String lwwdulpG;
+    public static String nUecUWJOJDVV;
+    public static String oxvkroIPky;
+    public static String qGvDIETFnskV;
+    public static String rFijEuTYxwitS;
+    public static String rHRwMGWR;
+    public static String rRaxWLx;
+    public static String sDqBAPQv;
+    public static String tuOKVAqfZqyCD;
+    public static String vBKpDJMEs;
+}

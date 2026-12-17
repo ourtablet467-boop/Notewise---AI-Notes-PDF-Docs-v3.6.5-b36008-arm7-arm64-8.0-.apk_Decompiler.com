@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:id="@+id/cloud_expiring_warning_container"
+    android:background="@drawable/slightly_rounded_shape"
+    android:paddingTop="15dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:backgroundTint="?attr/colorError"
+    android:paddingHorizontal="20dp">
+    <TextView
+        android:textAppearance="@style/TextAppearance.Material3.LabelLarge"
+        android:textColor="?attr/colorOnError"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cloud_about_to_expire_warning_message"/>
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <com.google.android.material.button.MaterialButton
+            android:textSize="12sp"
+            android:textColor="?attr/colorOnError"
+            android:id="@+id/manage_subscription_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="40dp"
+            android:text="@string/manage_subscription"
+            app:icon="@drawable/ic_cloud"
+            app:iconSize="15dp"
+            app:iconTint="?attr/colorOnError"
+            style="?attr/materialTextButtonStyle"/>
+        <com.google.android.material.button.MaterialButton
+            android:textSize="12sp"
+            android:textColor="?attr/colorOnError"
+            android:id="@+id/open_cloud_expiration_explanation_url_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="40dp"
+            android:text="@string/learn_more"
+            app:icon="@drawable/ic_open_link"
+            app:iconSize="15dp"
+            app:iconTint="?attr/colorOnError"
+            style="?attr/materialTextButtonStyle"/>
+    </LinearLayout>
+</LinearLayout>

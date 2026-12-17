@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/smaller_page_thumbnail_in_grid_container_height"
+    android:layout_marginHorizontal="@dimen/page_thumbnail_in_grid_margin"
+    android:layout_marginVertical="5dp">
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/note_overview_page_thumbnail_container"
+        android:clickable="true"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:foreground="?attr/selectableItemBackground"
+        android:layout_marginVertical="5dp"
+        app:cardCornerRadius="@dimen/thumbnail_corner_radius"
+        app:cardElevation="5dp"
+        app:layout_constraintBottom_toTopOf="@+id/page_number_text_view"
+        app:layout_constraintDimensionRatio="1:1.4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_max="@dimen/smaller_page_thumbnail_in_grid_height"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_max="@dimen/smaller_page_thumbnail_in_grid_width"
+        app:strokeColor="?attr/colorPrimary"
+        app:strokeWidth="3dp">
+        <ImageView
+            android:layout_gravity="center"
+            android:id="@+id/note_thumbnail_image_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:importantForAccessibility="no"/>
+        <com.yygg.note.app.shared.ui.SelectionIndicator
+            android:layout_gravity="bottom|center_horizontal"
+            android:id="@+id/page_thumbnail_selection_indicator"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginBottom="5dp"/>
+    </com.google.android.material.card.MaterialCardView>
+    <TextView
+        android:id="@+id/page_number_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

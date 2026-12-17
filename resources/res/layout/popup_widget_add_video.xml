@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:id="@+id/popup_content"
+        android:background="@drawable/popup_background"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/popup_margin"
+        android:minWidth="@dimen/popup_min_width"
+        android:elevation="@dimen/popup_elevation">
+        <com.yygg.note.app.shared.ui.RowButtonForMenu
+            android:id="@+id/select_from_gallery_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:row_button_for_menu_icon="@drawable/ic_add_photo"
+            app:row_button_for_menu_text="@string/select_from_gallery"/>
+        <com.yygg.note.app.shared.ui.RowButtonForMenu
+            android:id="@+id/select_from_files_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:row_button_for_menu_icon="@drawable/ic_folder_outline"
+            app:row_button_for_menu_text="@string/select_from_files"/>
+    </LinearLayout>
+</FrameLayout>

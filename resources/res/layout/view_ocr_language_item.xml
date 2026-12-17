@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:clickable="true"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/language_picker_item_height"
+    android:foreground="?attr/selectableItemBackground"
+    android:paddingHorizontal="10dp">
+    <TextView
+        android:textColor="?attr/colorPrimary"
+        android:gravity="center_vertical"
+        android:id="@+id/text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawablePadding="10dp"
+        android:paddingStart="10dp"
+        app:drawableLeftCompat="@drawable/ic_round_check_24"
+        app:drawableTint="?attr/colorPrimary"
+        style="@style/TextAppearance.Material3.BodyMedium"/>
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+</LinearLayout>

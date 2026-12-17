@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:visibility="gone"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:animateLayoutChanges="true">
+    <View
+        android:layout_gravity="center"
+        android:id="@+id/background_view_default"
+        android:background="@drawable/circle_shape"
+        android:layout_width="@dimen/note_overscroll_add_page_view_size"
+        android:layout_height="@dimen/note_overscroll_add_page_view_size"
+        android:layout_margin="@dimen/note_overscroll_add_page_view_margin"
+        android:elevation="6dp"
+        android:backgroundTint="?attr/colorSurface"/>
+    <View
+        android:layout_gravity="center"
+        android:id="@+id/background_view_activated"
+        android:background="@drawable/circle_shape"
+        android:visibility="gone"
+        android:layout_width="@dimen/note_overscroll_add_page_view_size"
+        android:layout_height="@dimen/note_overscroll_add_page_view_size"
+        android:layout_margin="@dimen/note_overscroll_add_page_view_margin"
+        android:elevation="6dp"
+        android:backgroundTint="?attr/colorPrimary"/>
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/progress_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/note_overscroll_add_page_view_margin"
+        android:progress="80"
+        android:elevation="6dp"
+        app:indicatorSize="@dimen/note_overscroll_add_page_view_size"/>
+    <ImageView
+        android:layout_gravity="center"
+        android:id="@+id/add_image_view"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_add"
+        android:elevation="6dp"
+        app:tint="?attr/colorOnSurface"/>
+</FrameLayout>

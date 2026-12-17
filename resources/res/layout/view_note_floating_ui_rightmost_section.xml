@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:background="@drawable/rounded_shape_for_floating_ui_container"
+    android:layout_width="wrap_content"
+    android:layout_height="@dimen/note_floating_ui_container_height"
+    android:elevation="@dimen/note_floating_ui_elevation"
+    android:paddingHorizontal="@dimen/note_floating_ui_padding">
+    <com.yygg.note.app.shared.ui.AvatarStack
+        android:id="@+id/avatar_stack"
+        android:visibility="gone"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="4dp"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="5dp"
+        app:is_avatar_stack_clickable="true"/>
+    <com.yygg.note.app.note.toolbox.buttons.SketchToolboxCircularButton
+        android:id="@+id/note_mode_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="2dp"
+        app:sketch_toolbox_circular_button_icon="@drawable/ic_draw"
+        app:sketch_toolbox_circular_button_icon_size="18dp"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/notewise_ai_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:icon="@drawable/ic_notewise_ai"
+        app:iconTint="@null"
+        style="@style/Widget.App.Button.IconButton.MoreCompact"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/note_more_options_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:icon="@drawable/ic_three_dot_more"
+        style="@style/Widget.App.Button.IconButton.MoreCompact"/>
+</LinearLayout>

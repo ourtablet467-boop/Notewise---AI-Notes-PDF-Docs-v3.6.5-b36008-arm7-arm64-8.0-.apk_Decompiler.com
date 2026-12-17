@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="40dp">
+    <TextView
+        android:textColor="?attr/colorOnSurface"
+        android:id="@+id/property_slider_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        style="@style/TextAppearance.Material3.BodyMedium"/>
+    <ImageView
+        android:id="@+id/info_button"
+        android:padding="3dp"
+        android:visibility="gone"
+        android:clickable="true"
+        android:layout_width="40dp"
+        android:layout_height="25dp"
+        android:src="@drawable/ic_info"
+        app:tint="?attr/colorOnSurfaceVariant"/>
+    <Space
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+    <com.yygg.note.app.shared.ui.CapsuleFilledButton
+        android:id="@+id/property_slider_value_dropdown_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:capsule_icon_button_height="@dimen/sketch_tool_capsule_filled_button_height"
+        app:capsule_icon_button_min_width="@dimen/sketch_tool_capsule_filled_button_min_width"
+        app:capsule_icon_button_text="10"/>
+</LinearLayout>

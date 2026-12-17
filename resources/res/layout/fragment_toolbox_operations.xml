@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:gravity="center"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:animateLayoutChanges="true">
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/undo_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:icon="@drawable/ic_undo"
+        style="@style/Widget.App.Button.IconButton.MoreCompact"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/redo_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:icon="@drawable/ic_redo"
+        style="@style/Widget.App.Button.IconButton.MoreCompact"/>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/finger_mode_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:icon="@drawable/ic_finger_scroll"
+        style="@style/Widget.App.Button.IconButton.MoreCompact"/>
+    <View
+        android:id="@+id/toolbox_divider_control"
+        android:background="?attr/colorOutlineVariant"
+        android:layout_width="@dimen/note_floating_ui_toolbox_divider_thickness"
+        android:layout_height="26dp"
+        android:layout_marginStart="@dimen/note_floating_ui_padding"/>
+</LinearLayout>

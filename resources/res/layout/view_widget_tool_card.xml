@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/widget_card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:layout_marginHorizontal="@dimen/page_margin_small">
+    <LinearLayout
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:id="@+id/widget_card_content"
+        android:background="@color/systemGray"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="14dp">
+        <ImageView
+            android:id="@+id/widget_icon"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:src="@drawable/ic_video"
+            android:importantForAccessibility="no"
+            app:tint="?attr/colorOnSurfaceInverse"/>
+        <TextView
+            android:textColor="?attr/colorOnSurfaceInverse"
+            android:ellipsize="end"
+            android:id="@+id/widget_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:maxLines="2"
+            android:layout_weight="1"
+            android:layout_marginHorizontal="12dp"
+            style="@style/TextAppearance.Material3.TitleMedium"/>
+        <com.yygg.note.app.shared.ui.CircularIconButton
+            android:id="@+id/widget_add_icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:circular_icon_button_background_tint="#33ffffff"
+            app:circular_icon_button_icon="@drawable/ic_add"
+            app:circular_icon_button_size="40dp"
+            app:circular_icon_button_tint="?attr/colorOnSurfaceInverse"/>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.imageview.ShapeableImageView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/template_color_button"
+    android:padding="4dp"
+    android:clickable="true"
+    android:layout_width="52dp"
+    android:layout_height="52dp"
+    android:foreground="?attr/selectableItemBackground"
+    android:src="@color/black"
+    android:elevation="3dp"
+    app:shapeAppearanceOverlay="@style/ShapeableCircle"
+    app:strokeColor="?attr/colorPrimary"
+    app:strokeWidth="4dp"/>

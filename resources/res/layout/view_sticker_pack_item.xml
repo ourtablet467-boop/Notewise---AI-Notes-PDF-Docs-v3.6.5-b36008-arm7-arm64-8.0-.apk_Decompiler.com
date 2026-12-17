@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_gravity="center_vertical"
+    android:id="@+id/sticker_pack_container"
+    android:layout_width="@dimen/sticker_tool_dialog_pack_item_width"
+    android:layout_height="@dimen/sticker_tool_dialog_pack_item_height"
+    android:layout_margin="2dp"
+    android:checkable="true"
+    android:backgroundTint="@color/transparent"
+    app:cardForegroundColor="@android:color/transparent"
+    app:checkedIconSize="0dp"
+    app:checkedIconVisible="false"
+    app:shapeAppearanceOverlay="@style/ShapeableCapsule"
+    app:strokeColor="@color/sticker_pack_item_stroke"
+    app:strokeWidth="2dp"
+    style="@style/Widget.Material3.CardView.Filled">
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/sticker_pack_image_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            app:shapeAppearanceOverlay="@style/ShapeableRoundImageView"/>
+        <com.google.android.material.progressindicator.CircularProgressIndicator
+            android:layout_gravity="center"
+            android:id="@+id/sticker_pack_loading_indicator"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            style="@style/Widget.Material3.CircularProgressIndicator.ExtraSmall"/>
+    </FrameLayout>
+</com.google.android.material.card.MaterialCardView>

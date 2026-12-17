@@ -1,0 +1,9 @@
+package da;
+
+/* JADX INFO: compiled from: r8-map-id-a61a4a8e15b40302172935a5ec4e635089b40ab0861898f89738a00f70061d9f */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class d {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final n9.d[] f16669a = {new n9.d(9, -1, "auth_api_credentials_begin_sign_in", true), new n9.d(2, -1, "auth_api_credentials_sign_out", true), new n9.d(1, -1, "auth_api_credentials_authorize", true), new n9.d(1, -1, "auth_api_credentials_revoke_access", true), new n9.d(1, -1, "auth_api_credentials_clear_token", true), new n9.d(4, -1, "auth_api_credentials_save_password", true), new n9.d(6, -1, "auth_api_credentials_get_sign_in_intent", true), new n9.d(3, -1, "auth_api_credentials_save_account_linking_token", true), new n9.d(3, -1, "auth_api_credentials_get_phone_number_hint_intent", true), new n9.d(1, -1, "auth_api_credentials_verify_with_google", true), new n9.d(1, -1, "auth_api_credentials_credential_provider", true), new n9.d(1, -1, "auth_api_credentials_save_webauthn_credential_specifics", true), new n9.d(1, -1, "auth_api_credentials_delete_webauthn_credential_specifics", false), new n9.d(1, -1, "auth_api_credentials_list_webauthn_credential_specifics", true), new n9.d(2, -1, "auth_api_credentials_get_google_passkey_for_export", true), new n9.d(1, -1, "auth_api_credentials_get_authentication_intent", true), new n9.d(1, -1, "auth_api_credentials_get_registration_intent", true), new n9.d(1, -1, "auth_api_credentials_check_key_availability", true), new n9.d(1, -1, "auth_api_credentials_has_discoverable_key", true), new n9.d(1, -1, "auth_api_credentials_validate_calling_browser", true), new n9.d(1, -1, "auth_api_credentials_validate_rp_id_and_calling_package", true), new n9.d(1, -1, "auth_api_credentials_get_credential_list_for_browser", true), new n9.d(1, -1, "auth_api_credentials_update_webauthn_credential_specifics", true)};
+}
